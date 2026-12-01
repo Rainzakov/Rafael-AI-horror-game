@@ -43,4 +43,9 @@ public class PlayerCharacter : MonoBehaviour
     {
         IsHiding = isHiding;
     }
+
+    public void Death()
+    {
+        Debug.Log("Lose");
+    }
 }
