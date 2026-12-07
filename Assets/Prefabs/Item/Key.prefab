@@ -328,6 +328,7 @@ GameObject:
   - component: {fileID: 2340692542335675022}
   - component: {fileID: 262791659582044302}
   - component: {fileID: 4696348847231163477}
+  - component: {fileID: 2936304931841928731}
   m_Layer: 6
   m_Name: Key
   m_TagString: Untagged
@@ -344,7 +345,7 @@ Transform:
   m_GameObject: {fileID: 8496468300789687433}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.23925307, z: -0, w: 0.9709573}
-  m_LocalPosition: {x: 0.74, y: 0.747, z: -0.32}
+  m_LocalPosition: {x: -0.89, y: 0.747, z: 0.91}
   m_LocalScale: {x: 0.9, y: 0.9, z: 0.9}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -393,6 +394,26 @@ MonoBehaviour:
   OnItemPicked:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &2936304931841928731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8496468300789687433}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 0
+  m_Area: 0
+  m_OverrideGenerateLinks: 0
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 1
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &9124436065342153291
 GameObject:
   m_ObjectHideFlags: 0

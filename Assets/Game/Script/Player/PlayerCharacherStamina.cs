@@ -17,6 +17,9 @@ public class PlayerCharacherStamina : MonoBehaviour
     [SerializeField]
     private float _staminaRegenValue = 20;
 
+    [SerializeField]
+    private AudioSource _breathingAudio;
+
     private float _currentStamina;
     private Coroutine _stopRegenStaminaCorutine;
 
@@ -68,6 +71,7 @@ public class PlayerCharacherStamina : MonoBehaviour
             }
         }
         _currentStamina = Mathf.Clamp( _currentStamina,0, _maxStamina );
+        _breathingAudio.volume = Mathf.Clamp01((1 - (_currentStamina / _maxStamina)) * 3f);
         HUDManager.instance.StaminaUI.SetStaminaFill(_currentStamina, _maxStamina);
     }
 
