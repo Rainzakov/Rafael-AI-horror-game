@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class PlayerCharacter : MonoBehaviour
 {
@@ -24,6 +25,8 @@ public class PlayerCharacter : MonoBehaviour
      [SerializeField]
      private FlashLight _flashlight;
 
+     public UnityEvent OnDeath;
+
     public PlayerCharacterMovement Movement => _movement;
     public PlayerCharacherStamina Stamina => _stamina;
     public InventoryManager Inventory => _inventory;
@@ -46,6 +49,7 @@ public class PlayerCharacter : MonoBehaviour
 
     public void Death()
     {
-        Debug.Log("Lose");
+        OnDeath?.Invoke();
     }
+
 }

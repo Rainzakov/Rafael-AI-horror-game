@@ -49,14 +49,29 @@ public class InteractDetector : MonoBehaviour
                                                         _detectorDistance,
                                                         _interactablePlayer);
             if (isDetectingInteractable)
-        {
+            {
             // munculkan tampilan objek yang terdekteksi
             Iinteractable interactable = hit.collider.gameObject.GetComponent<Iinteractable>();
-            if (interactable != null)
-            {
-                _detectedInterctable = interactable;
+                if (interactable != null)
+                {
+                    _detectedInterctable = interactable;
+                    HUDManager.instance.InterectionInfoUI.SetNameText(_detectedInterctable.Name);
+                    HUDManager.instance.InterectionInfoUI.SetVisible(true);
+                    HUDManager.instance.CrosshairUI.SetHighlight(true);
+                }
+                else
+                {
+                    _detectedInterctable = null;
+                    HUDManager.instance.InterectionInfoUI.SetVisible(false);
+                    HUDManager.instance.CrosshairUI.SetHighlight(false);
+                }
             }
-        }
+            else 
+            {
+            _detectedInterctable = null;
+            HUDManager.instance.InterectionInfoUI.SetVisible(false);
+            HUDManager.instance.CrosshairUI.SetHighlight(false);
+            }
         }
     }
 
@@ -67,6 +82,8 @@ public class InteractDetector : MonoBehaviour
             _detectedInterctable.Interact(_owner);
             _detectedInterctable = null;
             _isInteracting = true;
+            HUDManager.instance.InterectionInfoUI.SetVisible(false);
+            HUDManager.instance.CrosshairUI.SetHighlight(false);
         }
     }
 

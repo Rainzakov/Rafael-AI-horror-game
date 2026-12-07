@@ -18,10 +18,12 @@ public class FlashLight : MonoBehaviour
     public bool HasFlashlight => _owner.Inventory.CheckItem("FlashLight_001");
     public bool HasBattery => _batterLevel > 0;
 
-    private void Awake()
+    void Start()
     {
         _batterLevel = _initialBatteryLevel;
+        HUDManager.instance.BatteraLevelUI.UpdateBatteryUI(_batterLevel,_initialBatteryLevel);
     }
+
     public void UseFlashLight()
     {
         if (HasFlashlight == true && _light != null)
@@ -37,9 +39,17 @@ public class FlashLight : MonoBehaviour
         }
     }
 
+    public void setBatteryLevel(float batteryLevel)
+    {
+        _batterLevel = _batterLevel + batteryLevel;
+        _batterLevel = Mathf.Clamp(_batterLevel,0,_initialBatteryLevel);
+        HUDManager.instance.BatteraLevelUI.UpdateBatteryUI(_batterLevel,_initialBatteryLevel);
+    }
+
     public void RefillBatteryLevel()
     {
-    _batterLevel = _initialBatteryLevel;
+        _batterLevel = _initialBatteryLevel;
+        HUDManager.instance.BatteraLevelUI.UpdateBatteryUI(_batterLevel,_initialBatteryLevel);
     }
 
     private void Update()
@@ -66,6 +76,7 @@ public class FlashLight : MonoBehaviour
                 _batterLevel = 0;
                 _light.enabled = false;
             }
+            HUDManager.instance.BatteraLevelUI.UpdateBatteryUI(_batterLevel,_initialBatteryLevel);
         }
     }
 }

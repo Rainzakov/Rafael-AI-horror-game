@@ -73,6 +73,7 @@ public class InputManager : MonoBehaviour, InputActions.IPlayerActions
     {
         if (_inputAction != null)
         {
+            _inputAction.Player.Disable();
             _inputAction.Player.SetCallbacks(null);
             _inputAction.Dispose();
         }
