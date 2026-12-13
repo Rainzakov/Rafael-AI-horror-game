@@ -71,7 +71,7 @@ public class PlayerCharacherStamina : MonoBehaviour
             }
         }
         _currentStamina = Mathf.Clamp( _currentStamina,0, _maxStamina );
-        _breathingAudio.volume = Mathf.Clamp01((1 - (_currentStamina / _maxStamina)) * 3f);
+        _breathingAudio.volume = Mathf.Clamp01((1 - (_currentStamina / _maxStamina)) * 2f);
         HUDManager.instance.StaminaUI.SetStaminaFill(_currentStamina, _maxStamina);
     }
 

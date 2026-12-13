@@ -46,7 +46,8 @@ public class GhostSpawner : MonoBehaviour
     {
         float spwanDistance = Random.Range(_minSpawnDistance, _maxSpawnDistance);
         Vector3 spawnPos = _aiController.Target.transform.position - _aiController.Target.transform.forward * spwanDistance;
-        spawnPos.y = _aiController.transform.position.y;
+        spawnPos.y = _aiController.Target.transform.position.y;
+
 
         _aiController.NavMeshAgent.enabled = true;
         _aiController.NavMeshAgent.Warp(spawnPos);

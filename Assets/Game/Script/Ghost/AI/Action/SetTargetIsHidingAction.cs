@@ -18,12 +18,13 @@ public partial class SetTargetIsHidingAction : Action
 
     protected override Status OnUpdate()
     {
-        if (AI.Value == null && AI.Value.Target == null)
-        {
-            return Status.Failure;
-        }
-        TargetIsHiding.Value = AI.Value.Target.IsHiding;
-        return Status.Success;
+    if (AI.Value == null || AI.Value.Target == null)
+    {
+        return Status.Failure;
+    }
+
+    TargetIsHiding.Value = AI.Value.Target.IsHiding;
+    return Status.Success;
     }
 
     protected override void OnEnd()
