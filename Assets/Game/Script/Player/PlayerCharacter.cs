@@ -51,5 +51,9 @@ public class PlayerCharacter : MonoBehaviour
     {
         OnDeath?.Invoke();
     }
-
+    private void Awake()
+    {
+    Cursor.visible = false;
+    Cursor.lockState = CursorLockMode.Locked;
+    }
 }

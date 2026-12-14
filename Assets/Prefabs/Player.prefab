@@ -171,7 +171,6 @@ GameObject:
   - component: {fileID: 6880941928295395307}
   - component: {fileID: 3286205210386320130}
   - component: {fileID: 9182218345141153502}
-  - component: {fileID: 164250272736515793}
   - component: {fileID: 2995748740135780905}
   - component: {fileID: 6494621543020338281}
   - component: {fileID: 1710689363142562173}
@@ -308,18 +307,6 @@ MonoBehaviour:
   _sprintStaminaCost: 20
   _staminaRegenValue: 20
   _breathingAudio: {fileID: 3426015098148621990}
---- !u!114 &164250272736515793
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3679101891195930502}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b3def7c03e3b7e34d84e0208c8fd9795, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CursorController
 --- !u!114 &2995748740135780905
 MonoBehaviour:
   m_ObjectHideFlags: 0
