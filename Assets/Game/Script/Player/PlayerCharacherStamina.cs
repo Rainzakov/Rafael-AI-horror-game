@@ -39,6 +39,10 @@ public class PlayerCharacherStamina : MonoBehaviour
 
     public void CalculateStamina()
     {
+        if (_charatherMovement.Enabled == false)
+        {
+            return;
+        }
         if (_charatherMovement.IsSprint)
         {
             if (_stopRegenStaminaCorutine != null)

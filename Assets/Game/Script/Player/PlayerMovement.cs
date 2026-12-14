@@ -36,6 +36,13 @@ public class PlayerCharacterMovement : MonoBehaviour
     public void SetEnabled(bool isEnabled)
     {
         Enabled = isEnabled;
+        if (isEnabled == false)
+    {
+        SetSprint(false);
+        _movementDirection = Vector3.zero;
+        _velocityXZ = Vector3.zero;
+        _currentSpeed = _walkSpeed;
+    }
     }
 
     public void SetMoveDirection(Vector2 inputDirection)
