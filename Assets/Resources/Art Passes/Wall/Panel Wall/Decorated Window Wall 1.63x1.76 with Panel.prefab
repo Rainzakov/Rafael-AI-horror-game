@@ -214,6 +214,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 341
   m_Size: {x: 0.12, y: 0, z: 1.5}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -515,6 +516,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 361
   m_Size: {x: 0.12, y: 0, z: 1.5}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -816,6 +818,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 361
   m_Size: {x: 0.12, y: 0, z: 1.5}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -1117,6 +1120,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 291
   m_Size: {x: 0.25, y: 0, z: 1.5}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -1418,6 +1422,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 447
   m_Size: {x: 1.76, y: 0, z: 1.2}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -1719,6 +1724,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 291
   m_Size: {x: 0.25, y: 0, z: 1.5}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -2020,6 +2026,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 521
   m_Size: {x: 1.76, y: 0, z: 1.2}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
@@ -2321,6 +2328,7 @@ MonoBehaviour:
   m_UnmodifiedMeshVersion: 341
   m_Size: {x: 0.12, y: 0, z: 1.5}
   m_LocalCenter: {x: 0, y: 0, z: 0}
+  m_PivotRatio: {x: 0, y: 0, z: 0}
   references:
     version: 2
     RefIds:
