@@ -1,5 +1,5 @@
-
 using UnityEngine;
+using UnityEngine.UI;
 
 public class MinimapPlayerTracker : MonoBehaviour
 {
@@ -13,18 +13,31 @@ public class MinimapPlayerTracker : MonoBehaviour
     [Header("Rotation Settings")]
     [SerializeField] private float _rotationOffset = -90f;
 
+    [Header("Icon Settings")]
+    [SerializeField] private bool _showPlayerIcon = true;
+
     private RectTransform _iconRect;
+    private Image _iconImage;
 
     private Vector3 _worldStartPosition;
     private Vector2 _iconStartPosition;
 
+    public bool ShowPlayerIcon => _showPlayerIcon;
+
     private void Awake()
     {
         _iconRect = GetComponent<RectTransform>();
+        _iconImage = GetComponent<Image>();
+
+        if (_iconImage != null)
+            _iconImage.enabled = _showPlayerIcon;
     }
 
     private void LateUpdate()
     {
+        if (!_showPlayerIcon)
+            return;
+
         if (_player == null || _playerCamera == null)
             return;
 
@@ -32,14 +45,9 @@ public class MinimapPlayerTracker : MonoBehaviour
         UpdateIconRotation();
     }
 
-    public Vector2 GetIconPosition()
-    {
-        return _iconRect.anchoredPosition;
-    }
-
     public void ResetTracking(Vector2 startPosition, Vector2 movementScale)
     {
-        if (_player == null)
+        if (!_showPlayerIcon || _player == null)
             return;
 
         _movementScale = movementScale;
@@ -66,9 +74,7 @@ public class MinimapPlayerTracker : MonoBehaviour
         float cameraYaw = _playerCamera.eulerAngles.y;
 
         _iconRect.localEulerAngles = new Vector3(
-            0f,
-            0f,
-            -cameraYaw + _rotationOffset
+            0f, 0f, -cameraYaw + _rotationOffset
         );
     }
 }
